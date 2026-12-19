@@ -19,7 +19,7 @@ Fine. Un controllo automatico ti dice se manca qualcosa. Se il link del passo 2 
 ## I tip
 
 <!-- TIPS:START -->
-**6 tip da 1 persona.**
+**7 tip da 2 persone.**
 
 ### Prompt
 
@@ -34,6 +34,7 @@ Fine. Un controllo automatico ti dice se manca qualcosa. Se il link del passo 2 
 
 | Tip | Tool | Da |
 | --- | --- | --- |
+| [architettura memoria in md](tips/architettura-memoria-markdown.md) | qualsiasi | [@glingus](https://github.com/glingus) |
 | [Fai scrivere prima i test, poi il codice](tips/prima-i-test-poi-il-codice.md) | Qualsiasi | [@brankss](https://github.com/brankss) |
 
 ### Immagini e video
