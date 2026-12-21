@@ -19,7 +19,7 @@ Fine. Un controllo automatico ti dice se manca qualcosa. Se il link del passo 2 
 ## I tip
 
 <!-- TIPS:START -->
-**7 tip da 2 persone.**
+**8 tip da 3 persone.**
 
 ### Prompt
 
@@ -29,6 +29,7 @@ Fine. Un controllo automatico ti dice se manca qualcosa. Se il link del passo 2 
 | [Chiedi dove fa acqua, non se va bene](tips/chiedi-i-buchi-non-il-parere.md) | Qualsiasi | [@brankss](https://github.com/brankss) |
 | [Fatti fare le domande prima della risposta](tips/fatti-fare-le-domande.md) | Qualsiasi | [@brankss](https://github.com/brankss) |
 | [Incolla un esempio di quello che vuoi](tips/incolla-un-esempio.md) | Qualsiasi | [@brankss](https://github.com/brankss) |
+| [Verifica i fatti prima di far costruire all'AI](tips/verifica-prima-di-costruire.md) | Qualsiasi | [@Leozz18](https://github.com/Leozz18) |
 
 ### Coding
 
